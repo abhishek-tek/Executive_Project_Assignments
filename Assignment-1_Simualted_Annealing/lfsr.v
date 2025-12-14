@@ -1,4 +1,5 @@
-module lfsr // xnext​=x + delta ; here delta is random and bounded
+// to generate rnd for xnext​=x + delta ; here delta is random and bounded 
+module lfsr 
 (        
     input wire clk,
     input wire reset,
